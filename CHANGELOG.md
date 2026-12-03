@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Update the native Android SDK to `1.25.0` to use the shared KMP popup evaluator.
 - Update the iOS SDK and example push extension to `2.10.1` and set the minimum deployment target to iOS 15.0.
 - iOS apps must declare the native SDK's GitHub tag in their Podfile. See the [iOS installation instructions](README.md#ios).
 
