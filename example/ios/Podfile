@@ -21,6 +21,7 @@ target 'NotiflySdkExample' do
   $RNFirebaseAsStaticFramework = true
   pod 'GoogleUtilities', :modular_headers => true
   pod 'FirebaseCore', :modular_headers => true
+  pod 'notifly_sdk', :git => 'https://github.com/team-michael/notifly-ios-sdk.git', :tag => '2.10.1'
 
   use_react_native!(
     :path => config[:reactNativePath],
@@ -34,7 +35,7 @@ end
 
 target 'NotiflyNotificationExtension' do
   use_frameworks! :linkage => :static
-  pod 'notifly_sdk_push_extension', '2.9.0'
+  pod 'notifly_sdk_push_extension', :git => 'https://github.com/team-michael/notifly-ios-sdk.git', :tag => '2.10.1'
 end
 
 post_install do |installer|
