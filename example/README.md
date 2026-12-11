@@ -7,7 +7,6 @@ Create .env file with this format.
 ```.env
 NOTIFLY_PROJECT_ID=
 NOTIFLY_USERNAME=
-NOTIFLY_PASSWORD=
 ```
 
 ### Android

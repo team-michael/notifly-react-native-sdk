@@ -1,4 +1,4 @@
-import { NOTIFLY_PROJECT_ID, NOTIFLY_USERNAME, NOTIFLY_PASSWORD } from '@env';
+import { NOTIFLY_PROJECT_ID, NOTIFLY_USERNAME } from '@env';
 
 import { AppRegistry, Platform } from 'react-native';
 import AppWrapper from './src/AppWrapper';
@@ -13,7 +13,6 @@ if (Platform.OS === 'android') {
 notifly.initialize({
   projectId: NOTIFLY_PROJECT_ID,
   username: NOTIFLY_USERNAME,
-  password: NOTIFLY_PASSWORD,
 });
 notifly.setUserId('rn_test_user');
 

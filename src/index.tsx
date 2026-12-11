@@ -44,12 +44,12 @@ const eventReceiver =
 
 let isNativeNotificationClickListenerRegistered = false;
 
-export function initialize(params: InitializeParams): Promise<void> {
-  return NotiflyReactNativeSdk.initialize(
-    params.projectId,
-    params.username,
-    params.password
-  );
+export function initialize({
+  projectId,
+  username,
+}: InitializeParams): Promise<void> {
+  // The native bridge still expects a nonempty third argument.
+  return NotiflyReactNativeSdk.initialize(projectId, username, username);
 }
 
 export function setUserId(userId: string | null | undefined): Promise<void> {
