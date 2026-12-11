@@ -83,7 +83,7 @@ PODS:
     - nanopb/encode (= 3.30910.0)
   - nanopb/decode (3.30910.0)
   - nanopb/encode (3.30910.0)
-  - notifly_react_native_sdk (4.6.2):
+  - notifly_react_native_sdk (4.6.3):
     - notifly_sdk (= 2.10.1)
     - RCT-Folly
     - RCTRequired
@@ -2033,7 +2033,7 @@ SPEC CHECKSUMS:
   GoogleUtilities: 00c88b9a86066ef77f0da2fab05f65d7768ed8e1
   hermes-engine: 8eb265241fa1d7095d3a40d51fd90f7dce68217c
   nanopb: fad817b59e0457d11a5dfbde799381cd727c1275
-  notifly_react_native_sdk: e4e10df188ff7cd209293123011bce01c261199c
+  notifly_react_native_sdk: a76705c087a0b24789696b405de5072cde0e97c3
   notifly_sdk: 24146e52cb5adb4826e18725d308b9b50b6971ac
   notifly_sdk_push_extension: fb7898d811797333db994882d5954dff95146797
   PromisesObjC: f5707f49cb48b9636751c5b2e7d227e43fba9f47

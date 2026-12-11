@@ -4,7 +4,8 @@ export * from './inAppMessage';
 export interface InitializeParams {
   projectId: string;
   username: string;
-  password: string;
+  /** @deprecated Omit this field. The SDK uses the username for compatibility. */
+  password?: string;
 }
 
 export interface UserProperties {
