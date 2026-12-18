@@ -63,9 +63,9 @@ class NotiflySdkModule internal constructor(private val reactContext: ReactAppli
       val context: Context = reactContext.currentActivity ?: reactContext.applicationContext
 
       Notifly.setSdkType(NotiflyControlTokenImpl(), NotiflySdkWrapperType.REACT_NATIVE)
-      Notifly.setSdkVersion(NotiflyControlTokenImpl(), "4.6.3")
+      Notifly.setSdkVersion(NotiflyControlTokenImpl(), "4.7.0")
 
-      Notifly.initialize(context, projectId, username, password)
+      Notifly.initialize(context, projectId, username)
 
       promise.resolve(null)
     } catch (e: Exception) {
@@ -122,6 +122,16 @@ class NotiflySdkModule internal constructor(private val reactContext: ReactAppli
   override fun setTimezone(timezone: String, promise: Promise) {
     Notifly.setTimezone(reactContext, timezone)
     promise.resolve(null)
+  }
+
+  @ReactMethod
+  override fun setEventLoggingEnabled(enabled: Boolean, promise: Promise) {
+    try {
+      Notifly.setEventLoggingEnabled(enabled)
+      promise.resolve(null)
+    } catch (e: Exception) {
+      promise.reject(e)
+    }
   }
 
   @ReactMethod

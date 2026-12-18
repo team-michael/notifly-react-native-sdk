@@ -81,6 +81,14 @@ export function setTimezone(timezone: string): Promise<void> {
   return NotiflyReactNativeSdk.setTimezone(timezone);
 }
 
+/**
+ * Controls uploads for subsequent custom events. Local in-app triggers and
+ * SDK-generated events stay active. Uploads default to enabled on each launch.
+ */
+export function setEventLoggingEnabled(enabled: boolean): Promise<void> {
+  return NotiflyReactNativeSdk.setEventLoggingEnabled(enabled);
+}
+
 export function trackEvent(
   eventName: string,
   eventParams: EventProperties | null | undefined = undefined,
@@ -159,6 +167,7 @@ const notifly = {
   setEmail,
   setPhoneNumber,
   setTimezone,
+  setEventLoggingEnabled,
   trackEvent,
   getNotiflyUserId,
   setLogLevel,

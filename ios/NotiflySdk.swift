@@ -34,12 +34,12 @@ class NotiflyReactNativeSdk: RCTEventEmitter {
 
   @objc(initialize:withUsername:withPassword:withResolver:withRejecter:)
   func initialize(
-    projectId: String, username: String, password: String, resolve: RCTPromiseResolveBlock,
+    projectId: String, username: String, password _: String, resolve: RCTPromiseResolveBlock,
     reject _: RCTPromiseRejectBlock
   ) {
     Notifly.setSdkType(type: "react_native")
-    Notifly.setSdkVersion(version: "4.6.3")  // TODO: get version from package.json
-    Notifly.initialize(projectId: projectId, username: username, password: password)
+    Notifly.setSdkVersion(version: "4.7.0")  // TODO: get version from package.json
+    Notifly.initialize(projectId: projectId, username: username)
     connectInAppMessageListener()
     resolve(nil)
   }
@@ -93,6 +93,14 @@ class NotiflyReactNativeSdk: RCTEventEmitter {
     timezone: String, resolve: RCTPromiseResolveBlock, reject _: RCTPromiseRejectBlock
   ) {
     Notifly.setTimezone(timezone)
+    resolve(nil)
+  }
+
+  @objc(setEventLoggingEnabled:withResolver:withRejecter:)
+  func setEventLoggingEnabled(
+    _ enabled: Bool, resolve: RCTPromiseResolveBlock, reject _: RCTPromiseRejectBlock
+  ) {
+    Notifly.setEventLoggingEnabled(enabled)
     resolve(nil)
   }
 

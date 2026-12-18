@@ -12,6 +12,7 @@ export interface Spec extends TurboModule {
   setPhoneNumber(phoneNumber: string): Promise<void>;
   setTimezone(timezone: string): Promise<void>;
   getNotiflyUserId(): Promise<string | null>;
+  setEventLoggingEnabled(enabled: boolean): Promise<void>;
   trackEvent(
     eventName: string,
     eventParams: Object | null | undefined,

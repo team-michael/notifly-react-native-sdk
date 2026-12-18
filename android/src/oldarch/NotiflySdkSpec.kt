@@ -17,6 +17,7 @@ abstract class NotiflySdkSpec internal constructor(context: ReactApplicationCont
   abstract fun setEmail(email: String, promise: Promise)
   abstract fun setPhoneNumber(phoneNumber: String, promise: Promise)
   abstract fun setTimezone(timezone: String, promise: Promise)
+  abstract fun setEventLoggingEnabled(enabled: Boolean, promise: Promise)
   abstract fun trackEvent(
           eventName: String,
           params: ReadableMap?,
