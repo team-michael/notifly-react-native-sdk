@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.7.0] - 2026-12-18
+
+### Added
+
+- Add `setEventLoggingEnabled(boolean)` to pause and resume custom event uploads while preserving local in-app message evaluation and SDK-generated events. Uploads default to enabled on each app launch. Events tracked while disabled are never replayed.
+
+### Changed
+
+- Update the Android SDK to `1.28.0` and the iOS SDK and push extension to `2.13.0`. Update the [iOS Podfile tags](README.md#ios) and rebuild the app.
+- Use the passwordless native initializers while preserving existing React Native initialization calls.
+
 ## [4.6.3] - 2026-12-11
 
 ### Changed

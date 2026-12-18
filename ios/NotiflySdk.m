@@ -15,6 +15,8 @@ RCT_EXTERN_METHOD(setPhoneNumber:(NSString)phoneNumber withResolver:(RCTPromiseR
 
 RCT_EXTERN_METHOD(setTimezone:(NSString)timezone withResolver:(RCTPromiseResolveBlock)resolve withRejecter:(RCTPromiseRejectBlock)reject)
 
+RCT_EXTERN_METHOD(setEventLoggingEnabled:(BOOL)enabled withResolver:(RCTPromiseResolveBlock)resolve withRejecter:(RCTPromiseRejectBlock)reject)
+
 RCT_EXTERN_METHOD(trackEvent:(NSString)eventName withEventParams:(NSString _Nullable)eventParams withSegmentationEventParamKeys:(NSArray _Nullable)segmentationEventParamKeys withResolver:(RCTPromiseResolveBlock)resolve withRejecter:(RCTPromiseRejectBlock)reject)
 
 RCT_EXTERN_METHOD(getNotiflyUserId:(RCTPromiseResolveBlock)resolve withRejecter:(RCTPromiseRejectBlock)reject)

@@ -83,22 +83,22 @@ PODS:
     - nanopb/encode (= 3.30910.0)
   - nanopb/decode (3.30910.0)
   - nanopb/encode (3.30910.0)
-  - notifly_react_native_sdk (4.6.3):
-    - notifly_sdk (= 2.10.1)
+  - notifly_react_native_sdk (4.7.0):
+    - notifly_sdk (= 2.13.0)
     - RCT-Folly
     - RCTRequired
     - RCTTypeSafety
     - React-Codegen
     - React-Core
     - ReactCommon/turbomodule/core
-  - notifly_sdk (2.10.1):
-    - notifly_sdk/Full (= 2.10.1)
-  - notifly_sdk/Core (2.10.1)
-  - notifly_sdk/Full (2.10.1):
+  - notifly_sdk (2.13.0):
+    - notifly_sdk/Full (= 2.13.0)
+  - notifly_sdk/Core (2.13.0)
+  - notifly_sdk/Full (2.13.0):
     - FirebaseCore (< 20.0.0, >= 10.0.0)
     - FirebaseMessaging (< 20.0.0, >= 10.0.0)
     - notifly_sdk/Core
-  - notifly_sdk_push_extension (2.10.1)
+  - notifly_sdk_push_extension (2.13.0)
   - PromisesObjC (2.4.0)
   - RCT-Folly (2024.11.18.00):
     - boost
@@ -1768,8 +1768,8 @@ DEPENDENCIES:
   - GoogleUtilities
   - hermes-engine (from `../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec`)
   - notifly_react_native_sdk (from `../..`)
-  - notifly_sdk (from `https://github.com/team-michael/notifly-ios-sdk.git`, tag `2.10.1`)
-  - notifly_sdk_push_extension (from `https://github.com/team-michael/notifly-ios-sdk.git`, tag `2.10.1`)
+  - notifly_sdk (from `https://github.com/team-michael/notifly-ios-sdk.git`, tag `2.13.0`)
+  - notifly_sdk_push_extension (from `https://github.com/team-michael/notifly-ios-sdk.git`, tag `2.13.0`)
   - RCT-Folly (from `../node_modules/react-native/third-party-podspecs/RCT-Folly.podspec`)
   - RCT-Folly/Fabric (from `../node_modules/react-native/third-party-podspecs/RCT-Folly.podspec`)
   - RCTDeprecation (from `../node_modules/react-native/ReactApple/Libraries/RCTFoundation/RCTDeprecation`)
@@ -1873,10 +1873,10 @@ EXTERNAL SOURCES:
     :path: "../.."
   notifly_sdk:
     :git: https://github.com/team-michael/notifly-ios-sdk.git
-    :tag: 2.10.1
+    :tag: 2.13.0
   notifly_sdk_push_extension:
     :git: https://github.com/team-michael/notifly-ios-sdk.git
-    :tag: 2.10.1
+    :tag: 2.13.0
   RCT-Folly:
     :podspec: "../node_modules/react-native/third-party-podspecs/RCT-Folly.podspec"
   RCTDeprecation:
@@ -2011,10 +2011,10 @@ EXTERNAL SOURCES:
 CHECKOUT OPTIONS:
   notifly_sdk:
     :git: https://github.com/team-michael/notifly-ios-sdk.git
-    :tag: 2.10.1
+    :tag: 2.13.0
   notifly_sdk_push_extension:
     :git: https://github.com/team-michael/notifly-ios-sdk.git
-    :tag: 2.10.1
+    :tag: 2.13.0
 
 SPEC CHECKSUMS:
   boost: 7e761d76ca2ce687f7cc98e698152abd03a18f90
@@ -2033,9 +2033,9 @@ SPEC CHECKSUMS:
   GoogleUtilities: 00c88b9a86066ef77f0da2fab05f65d7768ed8e1
   hermes-engine: 8eb265241fa1d7095d3a40d51fd90f7dce68217c
   nanopb: fad817b59e0457d11a5dfbde799381cd727c1275
-  notifly_react_native_sdk: a76705c087a0b24789696b405de5072cde0e97c3
-  notifly_sdk: 24146e52cb5adb4826e18725d308b9b50b6971ac
-  notifly_sdk_push_extension: fb7898d811797333db994882d5954dff95146797
+  notifly_react_native_sdk: b0ada315c71eabf3e81194ff015be95b655f6436
+  notifly_sdk: 63ec2d26fec7713e6bb7aa6f86e6c6028edce4ce
+  notifly_sdk_push_extension: 88bd151dd0641fe03714f226819d61ff48d4eb02
   PromisesObjC: f5707f49cb48b9636751c5b2e7d227e43fba9f47
   RCT-Folly: 36fe2295e44b10d831836cc0d1daec5f8abcf809
   RCTDeprecation: 85b72250b63cfb54f29ca96ceb108cb9ef3c2079
@@ -2105,6 +2105,6 @@ SPEC CHECKSUMS:
   SocketRocket: d4aabe649be1e368d1318fdf28a022d714d65748
   Yoga: fdc0542faa3ba87e56f2030b3f3f2e21bc3ba01c
 
-PODFILE CHECKSUM: 9edc89a10fb8dfc8fde3215b17aed91edc84da47
+PODFILE CHECKSUM: 74039d796bd43dd1a7eb8bcf30caa7e7d0f23e53
 
 COCOAPODS: 1.16.2
