@@ -21,7 +21,7 @@ yarn add notifly-sdk@latest
 
 ### iOS
 
-Use iOS 15.0 or later. For `notifly-sdk` 4.7.0, add this line to your
+Use iOS 15.0 or later. For `notifly-sdk` 4.7.0 or 4.7.1, add this line to your
 app target in `ios/Podfile`. Replace any existing `notifly_sdk` declaration.
 React Native autolinks the wrapper, and this declaration gives CocoaPods the
 source for its native SDK dependency.
